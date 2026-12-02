@@ -75,7 +75,7 @@ Looking to contribute? See [CONTRIBUTING.md].
 * [authzed-py](https://github.com/authzed/authzed-py) ⭐ 51 | 🐛 19 | 🌐 Python | 📅 2026-11-20 - Official client library for Python
 * [authzed-java](https://github.com/authzed/authzed-java) ⭐ 28 | 🐛 19 | 🌐 Java | 📅 2026-11-20 - Official client library for JVM languages in Java
 * [authzed-rb](https://github.com/authzed/authzed-rb) ⭐ 22 | 🐛 4 | 🌐 Ruby | 📅 2026-11-20 - Official client library for Ruby
-* [authzed-dotnet](https://github.com/authzed/authzed-dotnet) ⭐ 16 | 🐛 0 | 🌐 C# | 📅 2026-11-30 - Official client library for Dotnet/CSharp
+* [authzed-dotnet](https://github.com/authzed/authzed-dotnet) ⭐ 16 | 🐛 2 | 🌐 C# | 📅 2026-12-01 - Official client library for Dotnet/CSharp
 
 ### Third-party Libraries
 
@@ -118,7 +118,7 @@ Looking to contribute? See [CONTRIBUTING.md].
 
 ### Official Tools
 
-* [zed](https://github.com/authzed/zed) ⭐ 168 | 🐛 58 | 🌐 Go | 📅 2026-11-27 - Official command-line tool for managing SpiceDB
+* [zed](https://github.com/authzed/zed) ⭐ 168 | 🐛 58 | 🌐 Go | 📅 2026-12-01 - Official command-line tool for managing SpiceDB
 * [SpiceDB Operator](https://github.com/authzed/spicedb-operator) ⭐ 108 | 🐛 38 | 🌐 Go | 📅 2026-11-09 - Official Kubernetes Operator for running SpiceDB
 * [Playground](https://play.authzed.com) - Official SpiceDB schema development environment
 * Thumper (proprietary) - Official load generation tool for SpiceDB
@@ -129,7 +129,7 @@ Looking to contribute? See [CONTRIBUTING.md].
 * [mejaz/spicedb-ui](https://github.com/mejaz/spicedb-ui) ⭐ 32 | 🐛 5 | 🌐 JavaScript | 📅 2026-07-16 - Third-party SpiceDB web interface that allows inspection and management of a running SpiceDB instance
 * [umbrellaassociates/opa-spicedb](https://github.com/umbrellaassociates/opa-spicedb) ⭐ 26 | 🐛 0 | 🌐 Go | 📅 2026-11-29 - Third-party build of Open Policy Agent with a plugin to query SpiceDB
 * [thomasdarimont/custom-opa-spicedb](https://github.com/thomasdarimont/custom-opa-spicedb) ⭐ 17 | 🐛 0 | 🌐 Go | 📅 2024-03-11 - Third-party build of Open Policy Agent with a plugin to query SpiceDB
-* [mleonidas/tree-sitter-authzed](https://github.com/mleonidas/tree-sitter-authzed) ⭐ 12 | 🐛 3 | 🌐 JavaScript | 📅 2025-09-11 - Neovim tree-sitter grammar and syntax for SpiceDB schemas
+* [mleonidas/tree-sitter-authzed](https://github.com/mleonidas/tree-sitter-authzed) ⭐ 12 | 🐛 4 | 🌐 JavaScript | 📅 2025-09-11 - Neovim tree-sitter grammar and syntax for SpiceDB schemas
 * [chiperific/vscode\_authzed\_syntax](https://github.com/chiperific/vscode_authzed_syntax) ⭐ 6 | 🐛 0 | 📅 2025-08-07 - Third-party VSCode syntax highlighting
 * [dguhr/keycloak-spicedb-eventlistener](https://github.com/DGuhr/keycloak-spicedb-eventlistener) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2026-03-04 - Syncs changes to [Keycloak](https://www.keycloak.org) users and groups to SpiceDB
 * [bushelpowered/spicedb-operator-chart](https://github.com/bushelpowered/spicedb-operator-chart) ⭐ 4 | 🐛 6 | 🌐 Go Template | 📅 2026-09-11 - Helm chart to install the SpiceDB Operator
@@ -154,9 +154,9 @@ Looking to contribute? See [CONTRIBUTING.md].
 
 ### Third-party Integrations
 
-* [gitpod-io/gitpod](https://github.com/gitpod-io/gitpod) ⭐ 13,799 | 🐛 449 | 🌐 TypeScript | 📅 2026-11-30 - GitPod's support for fine-grained authorization leverages SpiceDB
-* [wolfi-dev/os](https://github.com/wolfi-dev/os/blob/main/spicedb.yaml) ⭐ 1,320 | 🐛 118 | 🌐 Shell | 📅 2026-11-30 - Container build toolchain that packages SpiceDB
-* [raystack/frontier](https://github.com/raystack/frontier) ⭐ 345 | 🐛 58 | 🌐 Go | 📅 2026-11-30 - Cloud-native, role-based user management system and authorization server for your applications and API endpoints
+* [gitpod-io/gitpod](https://github.com/gitpod-io/gitpod) ⭐ 13,799 | 🐛 448 | 🌐 TypeScript | 📅 2026-12-02 - GitPod's support for fine-grained authorization leverages SpiceDB
+* [wolfi-dev/os](https://github.com/wolfi-dev/os/blob/main/spicedb.yaml) ⭐ 1,320 | 🐛 118 | 🌐 Shell | 📅 2026-12-01 - Container build toolchain that packages SpiceDB
+* [raystack/frontier](https://github.com/raystack/frontier) ⭐ 345 | 🐛 52 | 🌐 Go | 📅 2026-12-02 - Cloud-native, role-based user management system and authorization server for your applications and API endpoints
 * [infratographer/permissions-api](https://github.com/infratographer/permissions-api) ⭐ 11 | 🐛 56 | 🌐 Go | 📅 2026-11-23 - The default authorization strategy for Infratographer leverages SpiceDB
 * [guicassolato/authorino-spicedb](https://github.com/guicassolato/authorino-spicedb) ⭐ 5 | 🐛 1 | 📅 2023-02-16 - Implementation of [Envoy external authz](https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/ext_authz_filter) that can be driven by SpiceDB
 * [koralium/flowtide](https://koralium.github.io/flowtide/docs/connectors/spicedb) - Data streaming engine, can read/write data into SpiceDB and can also denormalize SpiceDB permissions when integrating with other databases/systems.
@@ -180,4 +180,4 @@ Looking to contribute? See [CONTRIBUTING.md].
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
